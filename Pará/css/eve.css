@@ -1,0 +1,156 @@
+
+/* CONFIGURAÇÕES GERAIS */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #faf5ed;
+    color: #705744;
+}
+
+/* CAPA */
+.Inicio {
+    min-height: 330px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    text-align: left;
+    padding: 55px 8%;
+
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(75, 48, 30, 0.78),
+            rgba(75, 48, 30, 0.20),
+            transparent
+        ),
+        url('../imagens/imagem\(12\).jpg');
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.Inicio h2 {
+    font-size: 32px;
+    color: #fff1dc;
+    font-weight: 400;
+    margin: 0;
+    letter-spacing: 1px;
+}
+
+.Inicio h1 {
+    font-size: 76px;
+    color: white;
+    font-weight: 800;
+    margin: 5px 0;
+    line-height: 1;
+    letter-spacing: 5px;
+}
+
+/* SEÇÕES */
+main section {
+    padding: 55px 8%;
+}
+
+main section h2 {
+    font-family: Georgia, serif;
+    font-size: 34px;
+    color: #852e2b;
+    margin: 0 0 22px;
+    position: relative;
+}
+
+main section h2::after {
+    content: "";
+    display: block;
+    width: 55px;
+    height: 3px;
+    background-color: #c98562;
+    margin-top: 12px;
+}
+
+main section p {
+    font-size: 16px;
+    line-height: 1.8;
+    margin: 0 0 15px;
+    color: #78604c;
+}
+.calendario {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+.evento {
+    background-color: #f3e9dc;
+    border-radius: 12px;
+    padding: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+    align-self: start;
+}
+
+.evento:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px #0002;
+}
+
+.evento summary {
+    list-style: none;
+}
+
+.evento summary::-webkit-details-marker {
+    display: none;
+}
+
+.data {
+    color: #a65d45;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.evento h3 {
+    color: #663d32;
+    margin: 10px 0;
+}
+
+.evento summary p {
+    color: #80665a;
+    font-size: 14px;
+}
+
+.informacoes {
+    border-top: 1px solid #d5bca9;
+    margin-top: 15px;
+    padding-top: 10px;
+    color: #604c42;
+    animation: aparecer 0.3s ease;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 700px) {
+    .calendario {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 450px) {
+    .calendario {
+        grid-template-columns: 1fr;
+    }
+}

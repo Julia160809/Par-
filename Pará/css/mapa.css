@@ -1,0 +1,376 @@
+
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #faf5ed;
+    color: #705744;
+}
+
+/* banner */
+.Inicio {
+    min-height: 330px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    text-align: left;
+    padding: 55px 8%;
+
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(75, 48, 30, 0.78),
+            rgba(75, 48, 30, 0.20),
+            transparent
+        ),
+        url('../imagens/imagem\(7\).jpg');
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.Inicio h2 {
+    font-size: 32px;
+    color: #fff1dc;
+    font-weight: 400;
+    margin: 0;
+    letter-spacing: 1px;
+}
+
+.Inicio h1 {
+    font-size: 76px;
+    color: white;
+    font-weight: 800;
+    margin: 5px 0;
+    line-height: 1;
+    letter-spacing: 5px;
+}
+
+
+
+.area-interativa {
+    width: 88%;
+    max-width: 1200px;
+    margin: 45px auto 65px;
+
+    display: grid;
+    grid-template-columns: minmax(0, 1.55fr) minmax(280px, 0.8fr);
+    align-items: start;
+    gap: 28px;
+}
+
+/*mapa */
+
+.mapa-lateral {
+    min-width: 0;
+}
+
+.titulo-mapa-imagem {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 16px;
+}
+
+.etiqueta-secao {
+    color: #b36c48;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.titulo-mapa-imagem h3 {
+    color: #765442;
+    font-size: 28px;
+    margin: 5px 0;
+    font-weight: 700;
+}
+
+.titulo-mapa-imagem p {
+    color: #88786c;
+    font-size: 14px;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.contador {
+    flex-shrink: 0;
+    background-color: #ead8c8;
+    color: #8b563c;
+    padding: 9px 13px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* IMAGEM mapa */
+
+.mapa-container {
+    position: relative;
+    width: 100%;
+    padding: 10px;
+    background-color: #fffdf9;
+    border: 1px solid #eadfd3;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(75, 48, 30, 0.09);
+    overflow: hidden;
+}
+
+#imagem-mapa {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 9px;
+}
+
+/* pontos */
+
+.mapa-container .ponto {
+    position: absolute;
+    z-index: 5;
+
+    width: 32px;
+    height: 32px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    transform: translate(-50%, -50%);
+
+    border: 2px solid #fff;
+    border-radius: 50%;
+
+    background-color: #a65e2e;
+    color: white;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    cursor: pointer;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.28);
+
+    transition: background-color 0.2s ease, transform 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.mapa-container .ponto:hover {
+    background-color: #c77b4e;
+    transform: translate(-50%, -50%) scale(1.18);
+}
+
+.mapa-container .ponto.selecionado {
+    background-color: #704333;
+    transform: translate(-50%, -50%) scale(1.2);
+    box-shadow: 0 0 0 5px rgba(166, 94, 46, 0.23);
+}
+
+/* LEGENDA */
+
+.legenda-mapa {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #817064;
+    font-size: 13px;
+    margin-top: 13px;
+}
+
+.bolinha {
+    width: 10px;
+    height: 10px;
+    display: inline-block;
+    background-color: #a65e2e;
+    border-radius: 50%;
+}
+
+/* INFORMAÇÕES */
+
+.informacoes {
+    background-color: #fffdf9;
+    border: 1px solid #eadfd3;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(75, 48, 30, 0.09);
+    align-self: center;
+}
+
+.imagem-destino {
+    min-height: 190px;
+    padding: 25px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    background-color: #956044;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+
+    color: white;
+    text-align: center;
+
+}
+
+
+.conteudo-informacoes {
+    padding: 25px;
+}
+
+
+
+.conteudo-informacoes h2 {
+    color: #765442;
+    font-size: 27px;
+    line-height: 1.2;
+    margin: 0 0 14px;
+}
+
+.conteudo-informacoes p {
+    color: #796b60;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+.linha-divisoria {
+    width: 100%;
+    height: 1px;
+    background-color: #eadfd3;
+    margin: 22px 0;
+}
+
+.conteudo-informacoes h3 {
+    color: #765442;
+    font-size: 17px;
+    margin: 0 0 9px;
+}
+
+
+.imagem-destino {
+    position: relative;
+    height: 190px;
+    overflow: hidden;
+    background-color: #956044;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.imagem-destino img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    inset: 0;
+    object-fit: cover;
+    display: none;
+    z-index: 2;
+}
+
+
+
+.texto-imagem {
+    position: relative;
+    z-index: 1;
+    font-size: 30px;
+    font-weight: 800;
+}
+
+/* RODAPÉ */
+
+footer {
+    text-align: center;
+}
+
+.footer-top {
+    background-color: #d58b68;
+    color: #553b2e;
+    padding: 15px 10px;
+    font-size: 13px;
+}
+
+.footer-bottom {
+    background-color: #856653;
+    color: #fffaf5;
+    padding: 17px 10px;
+    font-size: 13px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 900px) {
+    .area-interativa {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .informacoes {
+        display: grid;
+        grid-template-columns: 0.8fr 1.2fr;
+    }
+
+    .imagem-destino {
+        min-height: 100%;
+    }
+}
+
+@media (max-width: 600px) {
+    .introducao-mapa,
+    .area-interativa,
+    .texto-final {
+        width: 92%;
+    }
+
+    .introducao-mapa {
+        margin-top: 35px;
+    }
+
+    .titulo-mapa-imagem {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .titulo-mapa-imagem h3 {
+        font-size: 21px;
+    }
+
+    .mapa-container {
+        padding: 5px;
+        border-radius: 10px;
+    }
+
+    .mapa-container .ponto {
+        width: 25px;
+        height: 25px;
+        font-size: 10px;
+        border-width: 1.5px;
+    }
+
+    .informacoes {
+        display: block;
+    }
+
+    .imagem-destino {
+        min-height: 145px;
+    }
+
+    .conteudo-informacoes {
+        padding: 20px;
+    }
+
+    .conteudo-informacoes h2 {
+        font-size: 24px;
+    }
+}

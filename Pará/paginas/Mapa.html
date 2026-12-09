@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mapa | Cultura Pará</title>
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../css/mapa.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <a href="../index.html">Início</a>
+            <a href="cultura.html">Cultura</a>
+            <a href="eventos.html">Eventos</a>
+            <a href="geografia.html">Geografia</a>
+            <a href="lugares.html">Lugares</a>
+            <a href="Mapa.html" class="ativo">Mapa</a>
+            <a href="referencias.html">Referencias</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <div class="Inicio">
+            <h2>Explore e descubra os encantos do</h2>
+            <h1>PARÁ</h1>
+        </div>
+
+
+        <section class="area-interativa">
+
+            <div class="mapa-lateral">
+
+                <div class="titulo-mapa-imagem">
+                    <div>
+                        <h3>Escolha seu destino</h3>
+                        <p>Clique em um dos números para descobrir o lugar.</p>
+                    </div>
+
+                    <span class="contador">09 DESTINOS</span>
+                </div>
+
+                <div class="mapa-container">
+
+                    <img
+                        src="../imagens/mapa para.jpg"
+                        alt="Mapa geográfico do estado do Pará"
+                        id="imagem-mapa"
+                    >
+
+                    <button class="ponto" style="left:80%; top:31%;" data-indice="0" aria-label="Belém">1</button>
+                    <button class="ponto" style="left:86%; top:28%;" data-indice="1" aria-label="Salinópolis">2</button>
+                    <button class="ponto" style="left:33%; top:40%;" data-indice="2" aria-label="Alter do Chão">3</button>
+                    <button class="ponto" style="left:90%; top:30%;" data-indice="3" aria-label="Bragança">4</button>
+                    <button class="ponto" style="left:82%; top:26%;" data-indice="4" aria-label="Algodoal">5</button>
+                    <button class="ponto" style="left:68%; top:30%;" data-indice="5" aria-label="Ilha do Marajó">6</button>
+                    <button class="ponto" style="left:24%; top:52%;" data-indice="6" aria-label="Parque Nacional da Amazônia">7</button>
+                    <button class="ponto" style="left:38%; top:38%;" data-indice="7" aria-label="Monte Alegre">8</button>
+                    <button class="ponto" style="left:85%; top:34%;" data-indice="8" aria-label="Igarapé-Açu">9</button>
+
+                </div>
+
+                <div class="legenda-mapa">
+                    <span class="bolinha"></span>
+                    <span>Destinos turísticos selecionados</span>
+                </div>
+
+            </div>
+
+            <aside class="informacoes" aria-live="polite">
+
+                <div class="imagem-destino" id="imagem-destino">
+    <img id="foto-destino" src="" alt="Foto do destino">
+
+    <span class="texto-imagem">DESTINOS DO PARÁ</span>
+</div>
+
+                <div class="conteudo-informacoes">
+
+
+                    <h2 id="nome-lugar">Uma viagem pelo Pará!</h2>
+
+                    <p id="descricao">
+                        Cada região guarda histórias, paisagens, tradições
+                        e experiências únicas. Selecione um dos números
+                        no mapa e descubra o que cada destino tem de especial.
+                    </p>
+
+                    <div class="linha-divisoria"></div>
+
+                    <h3>O que conhecer?</h3>
+
+                    <p id="atracoes">
+                        Escolha um destino no mapa para conhecer suas
+                        principais atrações.
+                    </p>
+
+
+                </div>
+
+            </aside>
+
+        </section>
+
+        
+
+    </main>
+
+    <footer>
+        <div class="footer-top">
+            O Pará não é um destino, é uma experiência.
+        </div>
+  <div class="footer-bottom"><p>2026 Criado por: Júlia Alves Lima. </p> <p>4° Semestre de Informatica p/ Internet.</p>
+
+    </footer>
+
+    <script src="../js/mapa.js"></script>
+
+</body>
+</html>
